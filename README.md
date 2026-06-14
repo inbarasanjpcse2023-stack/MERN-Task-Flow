@@ -63,7 +63,7 @@ A full-stack task management web application built with the MERN stack, featurin
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/taskflow.git
+git clone https://github.com/inbarasanjpcse2023-stack/taskflow.git
 cd taskflow
 ```
 
